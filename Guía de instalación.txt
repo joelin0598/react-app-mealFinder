@@ -1,0 +1,34 @@
+Si los comandos dan error, concatenar al final --legacy-peer-deps
+
+- Instalar Node.js
+- Instalar Bootstrap para estilos CSS
+    comandos {
+        npm i bootstrap@5.3.3
+    } 
+- Instalar Extensión ee VS-Code Prettier para formatear el código
+- Instalar React-Icons para utilizar íconos
+- Instalar React Hook Form para manejar formularios
+    comandos {
+        npm i react-hook-form@7.51.3 
+    }
+- Instalar Zod 
+    comandos {
+        npm i zod@3.22.4 
+    }
+
+- Instalar React Hook REsolver
+    comandos{
+        npm i @hookform/resolvers@3.3.4
+    }
+
+- Instalar React 18.2 Compatible con versiones de Chakra más recientes.
+comandos {
+npm install react@18 react-dom@18
+}
+
+- Instalar Dependencias necesarias para proyecto MealFinder, compatibles con la versión de react en uso
+comandos{
+npm install @chakra-ui/react @emotion/react @emotion/styled framer-motion axios react-icons react-hook-form
+}
+
+
