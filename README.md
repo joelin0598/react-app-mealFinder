@@ -81,33 +81,6 @@ https://www.themealdb.com/api/json/v1/1/lookup.php?i={MEAL_ID}
 
 ⚠️ Todas las APIs son públicas y no requieren autenticación.
 
-🧑‍💻 Estructura general del proyecto
-css
-Copiar código
-src/
-
-components/
--Categories.tsx
--Header.tsx
--MainContent.tsx
--MealCard.tsx
--RecipeModal.tsx
--RecipeModalContent.tsx
--RecipeModalSkeleton.tsx
--SkeletonCard.tsx
--SideNav.tsx
-
-hooks/
--useHttpData.ts
--useFetch.ts
-
-types/
-
-- index.ts
-
-App.tsx
--main.tsx
-
 🎯 Objetivo del proyecto
 Este proyecto forma parte de mi portafolio personal como desarrollador frontend, demostrando:
 
