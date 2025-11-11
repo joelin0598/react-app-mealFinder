@@ -43,7 +43,6 @@ cd react-app-mealfinder
 2️⃣ Instalar dependencias
 
 ```bash
-Copiar código
 npm install
 
 ```
@@ -51,19 +50,16 @@ npm install
 3️⃣ Ejecutar en modo desarrollo
 
 ```bash
-Copiar código
 npm run dev
 
 ```
 
 El proyecto se abrirá normalmente en:
 
-Copiar código
 http://localhost:5173/
 4️⃣ Generar build de producción
 
 ```bash
-Copiar código
 npm run build
 
 ```
@@ -89,23 +85,28 @@ https://www.themealdb.com/api/json/v1/1/lookup.php?i={MEAL_ID}
 css
 Copiar código
 src/
-├── components/
-│ ├── Categories.tsx
-│ ├── Header.tsx
-│ ├── MainContent.tsx
-│ ├── MealCard.tsx
-│ ├── RecipeModal.tsx
-│ ├── RecipeModalContent.tsx
-│ ├── RecipeModalSkeleton.tsx
-│ ├── SkeletonCard.tsx
-│ └── SideNav.tsx
-├── hooks/
-│ ├── useHttpData.ts
-│ └── useFetch.ts
-├── types/
-│ └── index.ts
-├── App.tsx
-└── main.tsx
+
+components/
+-Categories.tsx
+-Header.tsx
+-MainContent.tsx
+-MealCard.tsx
+-RecipeModal.tsx
+-RecipeModalContent.tsx
+-RecipeModalSkeleton.tsx
+-SkeletonCard.tsx
+-SideNav.tsx
+
+hooks/
+-useHttpData.ts
+-useFetch.ts
+
+types/
+
+- index.ts
+
+App.tsx
+-main.tsx
 
 🎯 Objetivo del proyecto
 Este proyecto forma parte de mi portafolio personal como desarrollador frontend, demostrando:
@@ -132,3 +133,5 @@ Jonathan Guamuch
 📍 Guatemala
 💼 Desarrollador Full Stack Junior — Java Spring Boot | React
 📫 LinkedIn | GitHub
+
+🧨 Demo 🔗 https://react-app-meal-finder.vercel.app
